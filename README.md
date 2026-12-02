@@ -1,3 +1,4 @@
+<img width="603" height="336" alt="PBI1" src="https://github.com/user-attachments/assets/48283141-871b-441e-a3fe-28c7948a55f0" />
 # NORTHSTAR CYBERSECURITY THREATS AND INVESTIGATIONS
 
 ## Cybersecurity Log Analysis and Threat Investigation
